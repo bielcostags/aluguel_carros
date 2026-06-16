@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SalesMock - Lista de Veículos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-light">
+
+<header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container">
+          <a href="index.html" class="navbar-brand fw-bold">Aluguel de Carros</a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav py-2 py-lg-0 gap-2">
+              <li class="nav-item dropdown">
+                <a
+                  class="btn btn-success dropdown-toggle w-100 text-start text-lg-center"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <i class="bi bi-plus-circle me-1"></i> Cadastros
+                </a>
+
+                <ul class="dropdown-menu dropdown-menu-end shadow">
+                  <li>
+                    <a class="dropdown-item" href="cadastrar-clientes.html">
+                      Cadastrar Cliente
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="cadastrar-produtos.html">
+                      Cadastrar Produto
+                    </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a
+                  class="btn btn-primary dropdown-toggle w-100 text-start text-lg-center"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <i class="bi bi-list-ul me-1"></i> Listagens
+                </a>
+
+                <ul class="dropdown-menu dropdown-menu-end shadow">
+                  <li>
+                    <a class="dropdown-item" href="lista-clientes.html">
+                      Lista de Clientes
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="lista-produtos.html">
+                      Lista de Produtos
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="pb-2">Veículos Cadastrados (Aluguéis Correntes)</h2>
+        <a href="cadastrar-produtos.html" class="btn btn-success">
+            <i class="bi bi-plus-lg me-2"></i>Novo Veículo
+        </a>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover table-striped mb-0 align-middle">
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col" class="ps-4">Modelo</th>
+                            <th scope="col">Marca</th>
+                            <th scope="col">Ano</th>
+                            <th scope="col">Placa</th>
+                            <th scope="col">Valor Diária</th>
+                            <th scope="col">Dias</th>
+                            <th scope="col" class="pe-4 text-end">Valor Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-semibold ps-4">Chevrolet Onix</td>
+                            <td>Chevrolet</td>
+                            <td>2023</td>
+                            <td><span class="badge bg-secondary text-uppercase">ABC-1D23</span></td>
+                            <td>R$ 120,00</td>
+                            <td>5</td>
+                            <td class="pe-4 text-end fw-bold text-success">R$ 600,00</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold ps-4">Honda Civic</td>
+                            <td>Honda</td>
+                            <td>2022</td>
+                            <td><span class="badge bg-secondary text-uppercase">XYZ-9876</span></td>
+                            <td>R$ 250,00</td>
+                            <td>3</td>
+                            <td class="pe-4 text-end fw-bold text-success">R$ 750,00</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold ps-4">Jeep Compass</td>
+                            <td>Jeep</td>
+                            <td>2024</td>
+                            <td><span class="badge bg-secondary text-uppercase">JEP-4A21</span></td>
+                            <td>R$ 320,00</td>
+                            <td>7</td>
+                            <td class="pe-4 text-end fw-bold text-success">R$ 2.240,00</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold ps-4">Fiat Cronos</td>
+                            <td>Fiat</td>
+                            <td>2021</td>
+                            <td><span class="badge bg-secondary text-uppercase">MNO-5543</span></td>
+                            <td>R$ 140,00</td>
+                            <td>10</td>
+                            <td class="pe-4 text-end fw-bold text-success">R$ 1.400,00</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold ps-4">Toyota Corolla</td>
+                            <td>Toyota</td>
+                            <td>2023</td>
+                            <td><span class="badge bg-secondary text-uppercase">TYO-8B88</span></td>
+                            <td>R$ 280,00</td>
+                            <td>2</td>
+                            <td class="pe-4 text-end fw-bold text-success">R$ 560,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
